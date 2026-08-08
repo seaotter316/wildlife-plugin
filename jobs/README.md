@@ -11,18 +11,27 @@
 - [`professions/`](professions/): 전문 직업별 상세 설계
 - [`life-jobs/`](life-jobs/): 생활 직업별 상세 설계
 
-## 초기 전문 직업
+## 초기 구현 전문 직업
+
+초기 버전에서는 다음 전문 직업을 모두 구현한다.
 
 - [`농부`](professions/farmer.md)
 - [`탐험가`](professions/explorer.md)
 - [`건축가`](professions/builder.md)
 
-## 초기 생활 직업
+## 초기 구현 생활 직업
+
+초기 버전에서는 생활 직업 중 광부만 구현한다.
 
 - [`광부`](life-jobs/miner.md)
+
+다음 생활 직업은 설계 문서를 유지하지만 초기 구현에서는 제외한다.
+
 - [`나무꾼`](life-jobs/lumberjack.md)
 - [`낚시꾼`](life-jobs/fisher.md)
 - [`사냥꾼`](life-jobs/hunter.md)
+
+후속 생활 직업은 초기 버전 운영 이후 필요성과 우선순위를 다시 검토한다.
 
 ## 문서 작성 규칙
 
